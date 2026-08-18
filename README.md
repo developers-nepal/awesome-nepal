@@ -4,6 +4,7 @@ Generic list of anything awesome built in Nepal/by Nepali :nepal:
 Elixir
 ----------
 - [Auth0Ex](https://github.com/techgaun/auth0_ex) - Auth0 Client Library for Elixir
+- [Kriti](https://github.com/Naamche-Labs/kriti) - Open Nepali speech recognition (ASR) model by [Naamche Labs](https://naamchelabs.com). Shares rank #1 of 19 evaluated systems (24.08% WER), open weights (MIT).
 - [ExGoogle](https://github.com/techgaun/ex_google) - Google Cloud SDK
 - [http_digex](https://github.com/techgaun/http_digex)
 - [hulaaki](https://github.com/suvash/hulaaki) - MQTT library
